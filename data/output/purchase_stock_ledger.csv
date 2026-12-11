@@ -1,2 +1,3 @@
 entry_id,po_id,material_name,quantity,unit,change,timestamp
 MAT-0001,PO-2026-09-30-01,Spice mix,1000.0000,g,1000.0000,2026-10-10T16:04:18.659988+08:00
+MAT-0002,PO-2026-09-30-02,Chocolate chips,2000.0000,g,2000.0000,2026-10-15T22:13:13.575518+08:00

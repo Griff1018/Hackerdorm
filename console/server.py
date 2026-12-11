@@ -5,7 +5,7 @@ in the project root with tools restricted to read-only Enterprise Buddy toolkit 
 to the browser as Server-Sent Events. Consequential actions are executed deterministically by this
 server only after the owner approves them on the page, and only from a fixed whitelist.
 
-Start:  python console/server.py   ->  http://127.0.0.1:8090
+Start:  python console/server.py   ->  http://127.0.0.1:8091
 """
 from __future__ import annotations
 
@@ -54,7 +54,7 @@ RUNS_DIR = OUTPUT / "console_runs"
 AUDIT = OUTPUT / "console_audit.jsonl"
 BASELINE = CONSOLE / "_baseline"
 TZ = timezone(timedelta(hours=8))
-PORT = int(os.environ.get("ENTERPRISE_BUDDY_CONSOLE_PORT") or os.environ.get("PORT") or "8090")  # PORT is set by Render
+PORT = int(os.environ.get("ENTERPRISE_BUDDY_CONSOLE_PORT") or os.environ.get("PORT") or "8091")  # PORT is set by Render
 HOST = os.environ.get("ENTERPRISE_BUDDY_HOST", "127.0.0.1")  # 0.0.0.0 in the Docker image
 PASSWORD = os.environ.get("ENTERPRISE_BUDDY_PASSWORD", "")  # required for public deployments; empty = no login (local use)
 TIMEOUT_S = int(os.environ.get("ENTERPRISE_BUDDY_AGENT_TIMEOUT", "300"))

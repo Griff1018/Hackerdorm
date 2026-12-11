@@ -68,15 +68,21 @@
       "budget_already_used": "0.00",
       "budget_remaining_after_this": "773.20",
       "over_budget": false,
-      "status": "paid",
+      "status": "received",
       "paid_at": "2026-10-10T23:32:54.309223+08:00",
       "status_history": [
         {
           "status": "paid",
           "at": "2026-10-10T23:32:54.309223+08:00",
           "simulated": true
+        },
+        {
+          "status": "received",
+          "at": "2026-10-15T22:13:13.575518+08:00",
+          "simulated": true
         }
-      ]
+      ],
+      "received_at": "2026-10-15T22:13:13.575518+08:00"
     },
     {
       "order_id": "PO-2026-09-30-03",
@@ -154,9 +160,9 @@
     }
   ],
   "last_event": {
-    "action": "mark_paid",
+    "action": "mark_received",
     "po_id": "PO-2026-09-30-02",
-    "at": "2026-10-10T23:32:54.309223+08:00",
+    "at": "2026-10-15T22:13:13.575518+08:00",
     "simulated": true
   }
 }
